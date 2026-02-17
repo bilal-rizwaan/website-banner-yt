@@ -196,7 +196,7 @@ Edit:
 **Bilal Rizwan**\
 Front-End Web Developer
 
-Email: codewithbilal\
+Email: codewithbilal2026@gmail.com
 GitHub: https://github.com/bilal-rizwaan
 
 ------------------------------------------------------------------------
